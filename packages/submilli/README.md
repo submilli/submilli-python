@@ -4,6 +4,8 @@ The Python SDK for [submilli-server](https://github.com/submilli/submilli-runtim
 TypeScript programs under a Blueprint's policy, on behalf of a user, from any Python harness:
 an agent framework, a job queue, or a script.
 
+Website: [submilli.ai](https://submilli.ai/). Documentation: [submilli.ai/docs](https://submilli.ai/docs/).
+
 ```sh
 pip install submilli
 ```
